@@ -11,9 +11,9 @@ function composition in Elm.
 
 ## Features
 
-- Every classic bird as a typed combinator (Identity, Kestrel, Bluebird, etc.)
-- Pure Elm, no JavaScript interop
-- Doc examples are compiled and validated by the test suite
+- Every classic bird as a typed combinator (Identity, Kestrel, Bluebird, etc.).
+- Pure Elm, no JavaScript interop.
+- Doc examples are compiled and validated by the test suite.
 
 ## Installation
 
@@ -44,23 +44,23 @@ them.
 ## Repository layout
 
 ```
-./                      # repository root
-├── .agents/            # agent configuration (DotAgents protocol)
-├── .github/            # CI and CD workflows plus shared composite actions
-├── review/             # elm-review project with the custom rule set
-├── src/                # exposed package source
-├── tests/              # elm-test suites plus generated verify-examples output
-├── .gitattributes      # git attributes
-├── .gitignore          # git ignore rules
-├── AGENTS.md           # agent-facing documentation
-├── biome.json          # Biome config
-├── CLAUDE.md           # symlink to AGENTS.md
-├── elm.json            # Elm manifest
-├── LICENSE             # BSD 3-Clause licence
-├── package.json        # pnpm manifest and scripts
-├── pnpm-lock.yaml      # pnpm lockfile
-├── pnpm-workspace.yaml # pnpm workspace settings
-└── README.md           # this file
+./                      # repository root.
+├── .agents/            # agent configuration (DotAgents protocol).
+├── .github/            # CI and CD workflows plus shared composite actions.
+├── review/             # elm-review project with the custom rule set.
+├── src/                # exposed package source.
+├── tests/              # elm-test suites plus generated verify-examples output.
+├── .gitattributes      # git attributes.
+├── .gitignore          # git ignore rules.
+├── AGENTS.md           # agent-facing documentation.
+├── biome.json          # Biome config.
+├── CLAUDE.md           # symlink to AGENTS.md.
+├── elm.json            # Elm manifest.
+├── LICENSE             # BSD 3-Clause licence.
+├── package.json        # pnpm manifest and scripts.
+├── pnpm-lock.yaml      # pnpm lockfile.
+├── pnpm-workspace.yaml # pnpm workspace settings.
+└── README.md           # this file.
 ```
 
 ## Development
