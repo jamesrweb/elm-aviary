@@ -1,10 +1,12 @@
 ---
-kind: note
-id: repo-overview
-title: Repo overview - elm-aviary
 context: auto
+createdAt: 1794104063
+id: repo-overview
+kind: note
 summary: What the elm-aviary package is, how it is laid out, how to run its gates, and how CI and CD release it.
 tags: overview, architecture, elm, ci-cd
+title: Repo overview - elm-aviary
+updatedAt: 1797508800
 ---
 
 # Repo overview - elm-aviary
